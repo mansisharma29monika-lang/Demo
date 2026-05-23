@@ -1,0 +1,15 @@
+h1{
+    color:white;
+    background:navy !important;
+    text-align:center;
+    
+}
+div
+{
+    height:200px;
+    width:200;
+    margin:5px auto;
+    padding:5px;
+    border:2px solid red;
+
+}

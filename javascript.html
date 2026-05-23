@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="head">this is heading 1</h1>
+    <button onclick="changeheading()">change h1</button>"
+    <script type="text/javascript">
+        function changeheading()
+        {
+         /*document.getElementtById("head").style.color="blue";
+         More comment here..
+         */
+        let h1=document.getElementById("head");
+        h1.style.color="white";
+        h1.style.background="maroon";
+        h1.innerHTML="You clicked the Buttton !";
+
+         
+
+        }
+    </script>
+</body>
+</html>
